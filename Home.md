@@ -10,3 +10,10 @@ git clone https://github.com/Fyefee/Software-Tool-Final.git
 cd Software-Tool-Final
 docker-compose up --build
 ```
+
+### Frontend Automate Testing
+```
+cd frontend
+npm install
+npm run unit-test
+```
