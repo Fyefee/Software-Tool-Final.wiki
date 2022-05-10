@@ -51,3 +51,15 @@
 | <p align="center">22</p> | กรอกหมายเลขโทรศัพท์ไม่ถูกต้อง | ไม่กรอกหมายเลขโทรศัพท์ในช่องข้อความ | หมายเลขโทรศัพท์ | - | มี error ขึ้นเตือน |
 | <p align="center">23</p> | ยอมรับเงื่อนไขการใช้งาน | กดติ๊กถูกยอมรับเงื่อนไขการใช้งาน | - | - | ไม่มี error อะไรขึ้นเมื่อกดถัดไป |
 | <p align="center">24</p> | ไม่ยอมรับเงื่อนไขการใช้งาน | ไม่กดติ๊กถูกยอมรับเงื่อนไขการใช้งาน | - | - | มี error ขึ้นเตือน |
+
+# Technical
+* Frontend
+&emsp; NodeJS with React
+* Backend
+&emsp; NodeJS with ExpressJS
+* Test
+&emsp; Automate Testing by Jest
+* Database
+&emsp; MongoDB
+* Deploy
+&emsp; Docker
